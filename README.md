@@ -1,2 +1,2 @@
 # Hospital_Emergency_Room_Dashboard_
-Excel project to analyze hospital emergency room data and understand patient visits, waiting times, and overall hospital performance.
+Advanced Excel project to analyze hospital emergency room data and understand patient visits, waiting times, and overall hospital performance.
